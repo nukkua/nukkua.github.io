@@ -77,4 +77,14 @@ html.light {
     background: var(--sakura);
     color: var(--bg);
   }
+
+  a {
+    transition: color 150ms ease, text-decoration-color 150ms ease;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    a {
+      transition: none;
+    }
+  }
 }

@@ -23,7 +23,9 @@ const fmt = new Intl.DateTimeFormat('en', {
   timeZone: 'America/La_Paz',
 })
 const tick = () => {
-  clock.textContent = fmt.format(new Date())
+  const now = new Date()
+  clock.textContent = fmt.format(now)
+  clock.dateTime = now.toISOString()
 }
 tick()
 setInterval(tick, 30_000)
