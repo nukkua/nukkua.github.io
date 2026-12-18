@@ -1,13 +1,18 @@
 @import "tailwindcss";
+@import "@fontsource-variable/eb-garamond";
+@import "@fontsource-variable/eb-garamond/wght-italic.css";
+@import "@fontsource/courier-prime/400.css";
 
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --color-paper: #f4efe4;
-  --color-ink: #1b1916;
-  --color-night: #151413;
-  --color-bone: #e9e3d6;
-  --color-accent: #b8562f;
+  --font-serif: "EB Garamond Variable", Georgia, serif;
+  --font-mono: "Courier Prime", ui-monospace, monospace;
+  --color-paper: #f6f1e6;
+  --color-ink: #1f1c18;
+  --color-night: #161514;
+  --color-bone: #e8e2d5;
+  --color-accent: #a8472b;
 }
 
 @layer base {
@@ -17,6 +22,11 @@
 
   .dark {
     color-scheme: dark;
+  }
+
+  body {
+    font-size: 1.1875rem;
+    line-height: 1.6;
   }
 
   :focus-visible {
