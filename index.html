@@ -15,16 +15,16 @@
       }
     </script>
   </head>
-  <body class="bg-bg text-fg font-mono antialiased">
+  <body class="bg-bg text-fg font-serif antialiased">
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:p-3">Skip to content</a>
 
     <main id="main" class="mx-auto max-w-4xl px-6 py-10 sm:py-16">
       <header class="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 border-b border-line pb-4">
         <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-          <h1 class="text-2xl font-bold sm:text-3xl">Marco Antonio Justiniano</h1>
-          <span class="text-[13px] text-sakura">✿ nukkua</span>
+          <h1 class="text-3xl leading-none font-medium sm:text-4xl">Marco Antonio Justiniano</h1>
+          <span class="font-mono text-[13px] text-sakura">✿ nukkua</span>
         </div>
-        <div class="flex items-center gap-4 text-[13px] text-dim">
+        <div class="flex items-center gap-4 font-mono text-[13px] text-dim">
           <span>La Paz · <time id="clock" class="text-fg" title="my local time">--:--</time></span>
           <button id="theme" type="button" aria-label="Switch to light theme" class="cursor-pointer text-sakura underline-offset-4 hover:text-fg hover:underline">light</button>
         </div>
@@ -33,95 +33,95 @@
       <div class="mt-10 grid gap-x-12 gap-y-12 md:grid-cols-[minmax(0,1fr)_14rem]">
         <div>
           <section>
-            <p class="text-base leading-relaxed">
+            <p class="text-xl leading-relaxed">
               I'm a frontend developer at KLUBO in La Paz, Bolivia. Most days I
               write TypeScript and Vue or React; outside work I write Neovim
               plugins in Lua, usually because I wanted a feature that didn't exist yet.
             </p>
-            <p class="mt-4 text-base leading-relaxed text-dim">
+            <p class="mt-4 text-lg leading-relaxed text-dim">
               I like free software, Rust, NixOS and competitive programming. I did
               ICPC twice and made it to the South America finals both times.
             </p>
           </section>
 
           <section class="mt-12">
-            <h2 class="text-xl font-bold text-sakura">projects</h2>
+            <h2 class="text-2xl italic text-sakura">projects</h2>
 
-            <h3 class="mt-6 text-[13px] text-dim">web</h3>
+            <h3 class="mt-6 text-lg italic text-dim">web</h3>
             <ul class="mt-3 space-y-4">
               <li>
                 <p>
-                  <a href="https://github.com/nukkua/precos" class="font-bold text-sakura underline decoration-sakura/40 underline-offset-4 hover:text-fg">PRE-COS</a>
-                  <span class="text-[12px] text-dim"> Next.js, TypeScript</span>
+                  <a href="https://github.com/nukkua/precos" class="text-lg font-medium text-sakura underline decoration-sakura/40 underline-offset-4 hover:text-fg">PRE-COS</a>
+                  <span class="font-mono text-[12px] text-dim"> Next.js, TypeScript</span>
                 </p>
-                <p class="text-[14px] text-fg">
+                <p class="text-lg leading-relaxed">
                   Pre-military service management for Bolivia's Ministry of Defense.
                 </p>
               </li>
               <li>
                 <p>
-                  <a href="https://github.com/nukkua/checklo" class="font-bold text-sakura underline decoration-sakura/40 underline-offset-4 hover:text-fg">Checklo</a>
-                  <span class="text-[12px] text-dim"> Vue 3, TypeScript</span>
+                  <a href="https://github.com/nukkua/checklo" class="text-lg font-medium text-sakura underline decoration-sakura/40 underline-offset-4 hover:text-fg">Checklo</a>
+                  <span class="font-mono text-[12px] text-dim"> Vue 3, TypeScript</span>
                 </p>
-                <p class="text-[14px]">
+                <p class="text-lg leading-relaxed">
                   Shared to-dos and calendar for couples.
                 </p>
               </li>
               <li>
                 <p>
-                  <a href="https://github.com/nukkua/violence-detection" class="font-bold text-sakura underline decoration-sakura/40 underline-offset-4 hover:text-fg">Amanu</a>
-                  <span class="text-[12px] text-dim"> Kotlin, Python, TensorFlow</span>
+                  <a href="https://github.com/nukkua/violence-detection" class="text-lg font-medium text-sakura underline decoration-sakura/40 underline-offset-4 hover:text-fg">Amanu</a>
+                  <span class="font-mono text-[12px] text-dim"> Kotlin, Python, TensorFlow</span>
                 </p>
-                <p class="text-[14px]">
+                <p class="text-lg leading-relaxed">
                   Voice-triggered alert system for domestic violence. My thesis project.
                 </p>
               </li>
               <li>
                 <p>
-                  <a href="https://github.com/nukkua/vimsy" class="font-bold text-sakura underline decoration-sakura/40 underline-offset-4 hover:text-fg">vimsy</a>
-                  <span class="text-[12px] text-dim"> Next.js</span>
+                  <a href="https://github.com/nukkua/vimsy" class="text-lg font-medium text-sakura underline decoration-sakura/40 underline-offset-4 hover:text-fg">vimsy</a>
+                  <span class="font-mono text-[12px] text-dim"> Next.js</span>
                 </p>
-                <p class="text-[14px]">
+                <p class="text-lg leading-relaxed">
                   A typing game for learning Vim motions.
                 </p>
               </li>
             </ul>
 
-            <h3 class="mt-8 text-[13px] text-dim">neovim &amp; tools</h3>
+            <h3 class="mt-8 text-lg italic text-dim">neovim &amp; tools</h3>
             <ul class="mt-3 space-y-4">
               <li>
                 <p>
-                  <a href="https://github.com/nukkua/petal.nvim" class="font-bold text-sakura underline decoration-sakura/40 underline-offset-4 hover:text-fg">petal.nvim</a>
-                  <span class="text-[12px] text-dim"> Lua</span>
+                  <a href="https://github.com/nukkua/petal.nvim" class="text-lg font-medium text-sakura underline decoration-sakura/40 underline-offset-4 hover:text-fg">petal.nvim</a>
+                  <span class="font-mono text-[12px] text-dim"> Lua</span>
                 </p>
-                <p class="text-[14px]">
+                <p class="text-lg leading-relaxed">
                   Magit-style Git client for Neovim, built on the Git CLI.
                 </p>
               </li>
               <li>
                 <p>
-                  <a href="https://github.com/nukkua/pollen.nvim" class="font-bold text-sakura underline decoration-sakura/40 underline-offset-4 hover:text-fg">pollen.nvim</a>
-                  <span class="text-[12px] text-dim"> Lua</span>
+                  <a href="https://github.com/nukkua/pollen.nvim" class="text-lg font-medium text-sakura underline decoration-sakura/40 underline-offset-4 hover:text-fg">pollen.nvim</a>
+                  <span class="font-mono text-[12px] text-dim"> Lua</span>
                 </p>
-                <p class="text-[14px]">
+                <p class="text-lg leading-relaxed">
                   REST client that lives in .http files and runs requests with curl.
                 </p>
               </li>
               <li>
                 <p>
-                  <a href="https://github.com/nukkua/diff-ribbons.nvim" class="font-bold text-sakura underline decoration-sakura/40 underline-offset-4 hover:text-fg">diff-ribbons.nvim</a>
-                  <span class="text-[12px] text-dim"> Lua</span>
+                  <a href="https://github.com/nukkua/diff-ribbons.nvim" class="text-lg font-medium text-sakura underline decoration-sakura/40 underline-offset-4 hover:text-fg">diff-ribbons.nvim</a>
+                  <span class="font-mono text-[12px] text-dim"> Lua</span>
                 </p>
-                <p class="text-[14px]">
+                <p class="text-lg leading-relaxed">
                   Shows which changed blocks match across two Neovim diff windows.
                 </p>
               </li>
               <li>
                 <p>
-                  <a href="https://github.com/nukkua/noctua" class="font-bold text-sakura underline decoration-sakura/40 underline-offset-4 hover:text-fg">noctua</a>
-                  <span class="text-[12px] text-dim"> Rust</span>
+                  <a href="https://github.com/nukkua/noctua" class="text-lg font-medium text-sakura underline decoration-sakura/40 underline-offset-4 hover:text-fg">noctua</a>
+                  <span class="font-mono text-[12px] text-dim"> Rust</span>
                 </p>
-                <p class="text-[14px]">
+                <p class="text-lg leading-relaxed">
                   Terminal music player for local files, with Vim keybindings. Early days.
                 </p>
               </li>
@@ -129,9 +129,9 @@
           </section>
         </div>
 
-        <aside class="space-y-8 text-[13px] leading-relaxed">
+        <aside class="space-y-8 font-mono text-[13px] leading-relaxed">
           <div>
-            <h2 class="font-bold text-sakura">now</h2>
+            <h2 class="font-serif text-lg italic text-sakura">now</h2>
             <p class="mt-1">
               Learning Rust by building noctua, a terminal music player for local files.
             </p>
@@ -141,7 +141,7 @@
           </div>
 
           <div>
-            <h2 class="font-bold text-sakura">setup</h2>
+            <h2 class="font-serif text-lg italic text-sakura">setup</h2>
             <dl class="mt-1 grid grid-cols-[4.5rem_1fr] gap-y-0.5">
               <dt class="text-dim">os</dt><dd>NixOS</dd>
               <dt class="text-dim">wm</dt><dd>Hyprland</dd>
@@ -153,7 +153,7 @@
           </div>
 
           <div>
-            <h2 class="font-bold text-sakura">elsewhere</h2>
+            <h2 class="font-serif text-lg italic text-sakura">elsewhere</h2>
             <ul class="mt-1 space-y-0.5">
               <li><a href="https://github.com/nukkua" class="text-sakura underline decoration-sakura/40 underline-offset-4 hover:text-fg">GitHub</a></li>
               <li><a href="https://www.linkedin.com/in/marco-pancakes/" class="text-sakura underline decoration-sakura/40 underline-offset-4 hover:text-fg">LinkedIn</a></li>
@@ -162,9 +162,9 @@
             </ul>
           </div>
 
-          <p class="italic text-dim">// nukkua is Finnish for "to sleep".</p>
+          <p class="font-serif text-base italic text-dim">// nukkua is Finnish for "to sleep".</p>
 
-          <pre aria-hidden="true" class="text-[11px] leading-[1.15] text-sakura">    .--.
+          <pre aria-hidden="true" class="font-mono text-[11px] leading-[1.15] text-sakura">    .--.
    |o_o |
    |:_/ |
   //   \ \
@@ -174,8 +174,8 @@
         </aside>
       </div>
 
-      <footer class="mt-16 flex flex-wrap justify-between gap-x-6 gap-y-1 border-t border-line pt-4 text-[12px] text-dim">
-        <p>Colors from quiet + sakura. Type: Atkinson Hyperlegible Mono.</p>
+      <footer class="mt-16 flex flex-wrap justify-between gap-x-6 gap-y-1 border-t border-line pt-4 font-mono text-[12px] text-dim">
+        <p>Colors from quiet + sakura. Type: EB Garamond &amp; Courier Prime.</p>
         <p>Vite + Tailwind · December 2026</p>
       </footer>
     </main>

@@ -1,10 +1,12 @@
 @import "tailwindcss";
-@import "@fontsource-variable/atkinson-hyperlegible-mono";
-@import "@fontsource-variable/atkinson-hyperlegible-mono/wght-italic.css";
+@import "@fontsource-variable/eb-garamond";
+@import "@fontsource-variable/eb-garamond/wght-italic.css";
+@import "@fontsource/courier-prime/400.css";
 
 /* quiet + sakura: same palette as my Neovim colorscheme, waybar, rofi and kitty */
 @theme inline {
-  --font-mono: "Atkinson Hyperlegible Mono Variable", ui-monospace, monospace;
+  --font-serif: "EB Garamond Variable", Georgia, serif;
+  --font-mono: "Courier Prime", ui-monospace, monospace;
   --color-bg: var(--bg);
   --color-panel: var(--panel);
   --color-fg: var(--fg);
@@ -62,10 +64,8 @@ html.light {
 
 @layer base {
   body {
-    font-size: 15px;
-    line-height: 1.65;
-    /* kitty config: disable_ligatures always */
-    font-variant-ligatures: none;
+    font-size: 1.1875rem;
+    line-height: 1.6;
   }
 
   :focus-visible {
