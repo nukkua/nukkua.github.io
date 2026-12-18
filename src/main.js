@@ -3,16 +3,16 @@ import './style.css'
 const root = document.documentElement
 const toggle = document.querySelector('#theme')
 
-function setLabel(dark) {
-  toggle.textContent = dark ? 'light' : 'dark'
-  toggle.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme')
+function setLabel(light) {
+  toggle.textContent = light ? 'dark' : 'light'
+  toggle.setAttribute('aria-label', light ? 'Switch to dark theme' : 'Switch to light theme')
 }
 
-setLabel(root.classList.contains('dark'))
+setLabel(root.classList.contains('light'))
 toggle.addEventListener('click', () => {
-  const dark = root.classList.toggle('dark')
-  localStorage.setItem('theme', dark ? 'dark' : 'light')
-  setLabel(dark)
+  const light = root.classList.toggle('light')
+  localStorage.setItem('theme', light ? 'light' : 'dark')
+  setLabel(light)
 })
 
 const clock = document.querySelector('#clock')

@@ -1,41 +1,80 @@
 @import "tailwindcss";
-@import "@fontsource-variable/eb-garamond";
-@import "@fontsource-variable/eb-garamond/wght-italic.css";
-@import "@fontsource/courier-prime/400.css";
+@import "@fontsource-variable/atkinson-hyperlegible-mono";
+@import "@fontsource-variable/atkinson-hyperlegible-mono/wght-italic.css";
 
-@custom-variant dark (&:where(.dark, .dark *));
+/* quiet + sakura: same palette as my Neovim colorscheme, waybar, rofi and kitty */
+@theme inline {
+  --font-mono: "Atkinson Hyperlegible Mono Variable", ui-monospace, monospace;
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-fg: var(--fg);
+  --color-dim: var(--dim);
+  --color-faint: var(--faint);
+  --color-line: var(--line);
+  --color-edge: var(--edge);
+  --color-sakura: var(--sakura);
+  --color-rose: var(--rose);
+  --color-green: var(--green);
+  --color-gold: var(--gold);
+  --color-red: var(--red);
+  --color-lilac: var(--lilac);
+  --color-teal: var(--teal);
+  --color-row: var(--row);
+}
 
-@theme {
-  --font-serif: "EB Garamond Variable", Georgia, serif;
-  --font-mono: "Courier Prime", ui-monospace, monospace;
-  --color-paper: #f6f1e6;
-  --color-ink: #1f1c18;
-  --color-night: #161514;
-  --color-bone: #e8e2d5;
-  --color-accent: #a8472b;
+:root {
+  color-scheme: dark;
+  --bg: #050505;
+  --panel: #0c0c0c;
+  --fg: #dddddd;
+  --dim: #8a8a8a;
+  --faint: #666666;
+  --line: #333333;
+  --edge: rgba(255, 182, 193, 0.28);
+  --sakura: #ffb6c1;
+  --rose: #c49aa6;
+  --green: #9ecfa8;
+  --gold: #d8cf9e;
+  --red: #d98c8c;
+  --lilac: #c3a8d8;
+  --teal: #8fc3c3;
+  --row: #1a1a1a;
+}
+
+html.light {
+  color-scheme: light;
+  --bg: #f7f6f4;
+  --panel: #ffffff;
+  --fg: #1b1a19;
+  --dim: #66635f;
+  --faint: #8c8883;
+  --line: #d9d6d1;
+  --edge: rgba(168, 50, 79, 0.28);
+  --sakura: #a8324f;
+  --rose: #7d5560;
+  --green: #3d7549;
+  --gold: #77661d;
+  --red: #a84444;
+  --lilac: #6a4f8a;
+  --teal: #2c6c6c;
+  --row: #efedea;
 }
 
 @layer base {
-  :root {
-    color-scheme: light;
-  }
-
-  .dark {
-    color-scheme: dark;
-  }
-
   body {
-    font-size: 1.1875rem;
-    line-height: 1.6;
+    font-size: 15px;
+    line-height: 1.65;
+    /* kitty config: disable_ligatures always */
+    font-variant-ligatures: none;
   }
 
   :focus-visible {
-    outline: 2px solid var(--color-accent);
+    outline: 2px solid var(--sakura);
     outline-offset: 3px;
   }
 
   ::selection {
-    background: var(--color-accent);
-    color: #fff;
+    background: var(--sakura);
+    color: var(--bg);
   }
 }
