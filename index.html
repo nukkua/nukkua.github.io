@@ -3,9 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="nukkua — free software, Linux and tools for everyone." />
+    <meta
+      name="description"
+      content="Marco Antonio Justiniano (nukkua) — frontend developer in La Paz, Bolivia. Web apps, Neovim plugins and tools for Linux."
+    />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>nukkua — free software, Linux and tools</title>
+    <title>nukkua — Marco Antonio Justiniano</title>
     <script>
       const stored = localStorage.getItem('theme')
       const dark = stored ? stored === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches
@@ -16,57 +19,126 @@
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:p-3">Skip to content</a>
 
     <main id="main" class="mx-auto max-w-2xl px-6 py-16 sm:py-24">
-      <header class="flex items-baseline justify-between font-mono text-xs uppercase tracking-widest text-ink/70 dark:text-bone/70">
+      <header class="flex items-baseline justify-between gap-4 font-mono text-xs uppercase tracking-widest text-ink/70 dark:text-bone/70">
         <span>nukkua</span>
         <span class="flex items-center gap-4">
-          <time id="clock" title="your local time">--:--</time>
-          <button id="theme" type="button" aria-label="Toggle color theme" class="cursor-pointer underline-offset-4 hover:text-accent hover:underline">theme</button>
+          <span>La Paz · <time id="clock" title="my local time">--:--</time></span>
+          <button id="theme" type="button" aria-label="Switch to dark theme" class="cursor-pointer underline-offset-4 hover:text-accent hover:underline">dark</button>
         </span>
       </header>
 
       <section class="mt-16">
         <h1 class="text-4xl leading-tight tracking-tight sm:text-5xl">
-          Free software, Linux<br />and tools for everyone.
+          I build web apps<br />and Neovim plugins.
         </h1>
         <p class="mt-6 text-lg leading-relaxed text-ink/80 dark:text-bone/80">
-          I write code anyone can read, run and change. I use NixOS and Neovim,
-          and I like software that doesn't ask for permission.
+          I'm Marco Antonio Justiniano, a frontend developer at KLUBO in La Paz,
+          Bolivia. Two-time ICPC South America finalist. Most of my side projects
+          are Neovim plugins in Lua, plus the occasional Rust or Next.js experiment.
         </p>
       </section>
 
       <section class="mt-16">
         <h2 class="font-mono text-xs uppercase tracking-widest text-ink/70 dark:text-bone/70">Now</h2>
         <p class="mt-3 leading-relaxed">
-          Building vimsy, a small game for practicing Vim motions. The rest of my
-          time goes into my NixOS setup and tools I wish already existed.
+          Learning Rust with noctua, a terminal music player for local files.
+          Long-term I want to contribute to the Linux kernel. The rest is NixOS,
+          Neovim and Codeforces problems.
         </p>
       </section>
 
       <section class="mt-16">
-        <h2 class="font-mono text-xs uppercase tracking-widest text-ink/70 dark:text-bone/70">Projects</h2>
+        <h2 class="font-mono text-xs uppercase tracking-widest text-ink/70 dark:text-bone/70">Web</h2>
         <ul class="mt-4 divide-y divide-ink/15 dark:divide-bone/15">
           <li class="py-4">
-            <a
-              href="https://github.com/nukkua/vimsy"
-              class="underline decoration-accent decoration-2 underline-offset-4 hover:text-accent"
-            >vimsy</a>
+            <div class="flex items-baseline justify-between gap-4">
+              <a href="https://github.com/nukkua/precos" class="underline decoration-accent decoration-2 underline-offset-4 hover:text-accent">PRE-COS</a>
+              <span class="font-mono text-xs text-ink/70 dark:text-bone/70">Next.js · TypeScript</span>
+            </div>
             <p class="mt-1 text-ink/80 dark:text-bone/80">
-              A typing game for practicing Vim motions. Built with Next.js.
+              Pre-military service management for Bolivia's Ministry of Defense.
+            </p>
+          </li>
+          <li class="py-4">
+            <div class="flex items-baseline justify-between gap-4">
+              <a href="https://github.com/nukkua/checklo" class="underline decoration-accent decoration-2 underline-offset-4 hover:text-accent">Checklo</a>
+              <span class="font-mono text-xs text-ink/70 dark:text-bone/70">Vue 3 · TypeScript</span>
+            </div>
+            <p class="mt-1 text-ink/80 dark:text-bone/80">
+              Shared to-dos and calendar for couples.
+            </p>
+          </li>
+          <li class="py-4">
+            <div class="flex items-baseline justify-between gap-4">
+              <a href="https://github.com/nukkua/violence-detection" class="underline decoration-accent decoration-2 underline-offset-4 hover:text-accent">Amanu</a>
+              <span class="font-mono text-xs text-ink/70 dark:text-bone/70">Kotlin · Python · TensorFlow</span>
+            </div>
+            <p class="mt-1 text-ink/80 dark:text-bone/80">
+              Voice-triggered alert system for domestic violence. My thesis project.
+            </p>
+          </li>
+          <li class="py-4">
+            <div class="flex items-baseline justify-between gap-4">
+              <a href="https://github.com/nukkua/vimsy" class="underline decoration-accent decoration-2 underline-offset-4 hover:text-accent">vimsy</a>
+              <span class="font-mono text-xs text-ink/70 dark:text-bone/70">Next.js</span>
+            </div>
+            <p class="mt-1 text-ink/80 dark:text-bone/80">
+              A typing game for learning Vim motions.
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="mt-16">
+        <h2 class="font-mono text-xs uppercase tracking-widest text-ink/70 dark:text-bone/70">Neovim &amp; tools</h2>
+        <ul class="mt-4 divide-y divide-ink/15 dark:divide-bone/15">
+          <li class="py-4">
+            <div class="flex items-baseline justify-between gap-4">
+              <a href="https://github.com/nukkua/petal.nvim" class="underline decoration-accent decoration-2 underline-offset-4 hover:text-accent">petal.nvim</a>
+              <span class="font-mono text-xs text-ink/70 dark:text-bone/70">Lua</span>
+            </div>
+            <p class="mt-1 text-ink/80 dark:text-bone/80">
+              Magit-style Git client for Neovim, built on the Git CLI.
+            </p>
+          </li>
+          <li class="py-4">
+            <div class="flex items-baseline justify-between gap-4">
+              <a href="https://github.com/nukkua/pollen.nvim" class="underline decoration-accent decoration-2 underline-offset-4 hover:text-accent">pollen.nvim</a>
+              <span class="font-mono text-xs text-ink/70 dark:text-bone/70">Lua</span>
+            </div>
+            <p class="mt-1 text-ink/80 dark:text-bone/80">
+              REST client that lives in .http files and runs requests with curl.
+            </p>
+          </li>
+          <li class="py-4">
+            <div class="flex items-baseline justify-between gap-4">
+              <a href="https://github.com/nukkua/diff-ribbons.nvim" class="underline decoration-accent decoration-2 underline-offset-4 hover:text-accent">diff-ribbons.nvim</a>
+              <span class="font-mono text-xs text-ink/70 dark:text-bone/70">Lua</span>
+            </div>
+            <p class="mt-1 text-ink/80 dark:text-bone/80">
+              Shows which changed blocks match across two Neovim diff windows.
+            </p>
+          </li>
+          <li class="py-4">
+            <div class="flex items-baseline justify-between gap-4">
+              <a href="https://github.com/nukkua/noctua" class="underline decoration-accent decoration-2 underline-offset-4 hover:text-accent">noctua</a>
+              <span class="font-mono text-xs text-ink/70 dark:text-bone/70">Rust</span>
+            </div>
+            <p class="mt-1 text-ink/80 dark:text-bone/80">
+              Terminal music player for local files, with Vim keybindings. Early days.
             </p>
           </li>
         </ul>
       </section>
 
       <footer class="mt-24 border-t border-ink/15 pt-6 font-mono text-xs leading-relaxed text-ink/70 dark:border-bone/15 dark:text-bone/70">
-        <p>
-          <a href="https://github.com/nukkua" class="underline underline-offset-4 hover:text-accent">github.com/nukkua</a>
-          <!-- add your email or mastodon here -->
+        <p class="flex flex-wrap gap-x-4 gap-y-1">
+          <a href="https://github.com/nukkua" class="underline underline-offset-4 hover:text-accent">GitHub</a>
+          <a href="https://www.linkedin.com/in/marco-pancakes/" class="underline underline-offset-4 hover:text-accent">LinkedIn</a>
+          <a href="https://codeforces.com/profile/nukkua" class="underline underline-offset-4 hover:text-accent">Codeforces</a>
+          <a href="mailto:marco.salazar.2014.com@gmail.com" class="underline underline-offset-4 hover:text-accent">Email</a>
         </p>
-        <p class="mt-2">
-          Hand-written HTML, Vite and Tailwind. No template, no trackers, no
-          JavaScript required. Made on NixOS.
-        </p>
-        <p class="mt-2">Last updated December 2026.</p>
+        <p class="mt-3">Made on NixOS with Neovim.</p>
       </footer>
     </main>
 
