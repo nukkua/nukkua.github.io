@@ -82,6 +82,46 @@ html.light {
     transition: color 150ms ease, text-decoration-color 150ms ease;
   }
 
+  header::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    height: 1px;
+    background: var(--line);
+    transform-origin: left;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    header::after {
+      animation: draw 800ms ease-in-out;
+    }
+
+    .blossom {
+      animation: bloom 620ms cubic-bezier(.2, .8, .2, 1) 100ms backwards;
+    }
+
+    section, aside {
+      animation: rise 480ms ease-out 80ms backwards;
+    }
+
+    section + section, aside {
+      animation-delay: 160ms;
+    }
+  }
+
+  @keyframes draw {
+    from { transform: scaleX(0); background: var(--sakura); }
+    55% { background: var(--rose); }
+  }
+
+  @keyframes bloom {
+    from { transform: rotate(-45deg) scale(.3); opacity: 0; }
+  }
+
+  @keyframes rise {
+    from { transform: translateY(6px); opacity: .45; }
+  }
+
   @media (prefers-reduced-motion: reduce) {
     a {
       transition: none;
